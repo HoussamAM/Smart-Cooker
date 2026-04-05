@@ -99,8 +99,8 @@ The controller Arduino parses this string to extract temperature and gas mark va
 
 ## 🔗 Links
 
-- 🔗 [TinkerCAD Simulation](#) — *(replace with your TinkerCAD share link)*
-- 💻 [GitHub Repository](#) — *(replace with your GitHub repo link)*
+- 🔗 [https://www.tinkercad.com/things/eE4FmyL5sOB-smart-cooker]
+- 💻 [https://github.com/HoussamAM/Smart-Cooker]
 
 ---
 
