@@ -101,7 +101,7 @@ The controller Arduino parses this string to extract temperature and gas mark va
 
 - 🔗 [https://www.tinkercad.com/things/eE4FmyL5sOB-smart-cooker]
 - 💻 [https://github.com/HoussamAM/Smart-Cooker]
-- 📁 `circuit.brd` — TinkerCAD circuit export, open with Eagle or Autodesk Fusion 360
+- 📁 `circuit.brd` — TinkerCAD circuit export, open with Eagle or Autodesk Fusion 360 
 ---
 
 ## Context
